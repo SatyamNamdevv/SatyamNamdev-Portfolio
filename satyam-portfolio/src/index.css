@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.fade-up {
+  transform: translateY(8px);
+  opacity: 0;
+  transition: all 500ms ease;
+}
+.fade-up.show {
+  transform: translateY(0);
+  opacity: 1;
+}
